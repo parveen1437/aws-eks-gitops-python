@@ -9,3 +9,5 @@ infra/terraform/terraform.tfstate.backup
 # OS / misc
 *.log
 .DS_Store
+infra/terraform/.terraform.lock.hcl
+infra/terraform/.terraform.tfstate.lock.info
