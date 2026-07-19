@@ -86,4 +86,4 @@ kubectl get applications -n argocd
 ---
 
 **Author:** Parveen Shaik — Senior Cloud & DevOps Engineer
-[LinkedIn](https://www.linkedin.com/in/parveenshaik07/) · [Portfolio](#)
+[LinkedIn](https://www.linkedin.com/in/parveenshaik07/) · [Portfolio](https://parveen1437.github.io)
